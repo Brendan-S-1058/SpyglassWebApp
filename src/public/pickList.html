@@ -175,7 +175,7 @@
         console.log ('COPRSSSSS WOOOOOOOOO')
         data = await copr([document.getElementById('sortMeth').value + '@'].concat(send));
       } else if (document.getElementById('sortMeth').value == 'magic') {
-        Graph(send);
+        await Graph(send, false);
         data = await magic(send);
       }
     } else if (graphState == 1) {
@@ -194,7 +194,7 @@
         console.log ('COPRSSSSS WOOOOOOOOO')
         data = await copr([document.getElementById('sortMeth').value + '@'].concat(send));
       } else if (document.getElementById('sortMeth').value == 'magic') {
-        await Graph(data, false)
+        await Graph(send, false)
         data = await magic(send);
       }
     }
