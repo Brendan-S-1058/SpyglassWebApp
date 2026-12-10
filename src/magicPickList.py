@@ -65,9 +65,9 @@ def Main():
             firstWon = True
 
         for i in range(len(initialOrder)):
-            if initialOrder[i] == comp[0]:
+            if str(initialOrder[i]) == str(comp[0]):
                 firstInd = i
-            if initialOrder[i] == comp[1]:
+            if str(initialOrder[i]) == str(comp[1]):
                 secondInd = i
 
         isUpset = (firstWon ^ (firstInd < secondInd))
