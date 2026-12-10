@@ -53,7 +53,9 @@ def Main ():
 
     finalList = Order (finalDataDict, team, justWrite)
 
-    print (finalList, file=sys.stderr)
+    print ('check 5', file=sys.stderr)
+
+    print ('finalList: ' + finalList, file=sys.stderr)
 
     print (json.dumps(finalList))
     
@@ -426,12 +428,14 @@ def Order (inputDict, teamDir, justWrite):
     toWrite = ''
     print ('outputList: ' + str(outputList), file=sys.stderr)
     for i in range (len(outputList)):
-        print ('outputlist[0]: ' + str(outputList[0]))
-        toWrite += outputList[i][0]
+        toWrite += outputList[i][0] + ','
 
+    print ('check 1', file=sys.stderr)
     with open ("public/data/Teams/" + teamDir + "/" + teamDir + "baselineOrder.txt", 'w') as file:
         file.write(toWrite)
         file.close ()
+
+    print ('check 2', file=sys.stderr)
     
     finalOutputList = []
     for i in range (len(outputList)):
@@ -442,6 +446,8 @@ def Order (inputDict, teamDir, justWrite):
             else:
                 holdString += str(outputList[i][i2])
         finalOutputList.append(holdString)
+
+    print ('check 3', file=sys.stderr)
 
     return (finalOutputList)
         

@@ -613,6 +613,8 @@ async function dpra(input) {
       body: JSON.stringify(State),
     });
 
+    console.log('hey what\'s going on');
+    console.log(res.json());
     console.log(res);
 
     if (!res.ok){
