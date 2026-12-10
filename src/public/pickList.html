@@ -610,7 +610,7 @@ async function dpra(input) {
     const res = await fetch ("/qualPL", {
       method: "POST",
       headers: {"Content-Type": "application/json"},
-      body: JSON.stringify(State),
+      body: JSON.stringify(data),
     });
 
     console.log('hey what\'s going on');
