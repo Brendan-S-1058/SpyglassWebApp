@@ -64,6 +64,8 @@ def Main():
         if int(comp[2]) == 0:
             firstWon = True
 
+        print ('comp: ' + str(comp), file=sys.stderr)
+        print ('initialOrder: ' + str(initialOrder), file=sys.stderr)
         for i in range(len(initialOrder)):
             if str(initialOrder[i]) == str(comp[0]):
                 firstInd = i
