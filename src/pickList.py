@@ -428,9 +428,10 @@ def Order (inputDict, teamDir, justWrite):
     toWrite = ''
     print ('outputList: ' + str(outputList), file=sys.stderr)
     for i in range (len(outputList)):
-        toWrite += outputList[i][0] + ','
+        if outputList[i][0] != '\n':
+            toWrite += outputList[i][0] + ','
 
-    print ('check 1', file=sys.stderr)
+    print ('toWrite: ' + str(toWrite), file=sys.stderr)
     with open ("public/data/Teams/" + teamDir + "/" + teamDir + "baselineOrder.txt", 'w') as file:
         file.write(toWrite)
         file.close ()

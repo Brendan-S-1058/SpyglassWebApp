@@ -31,6 +31,8 @@ def Main():
         allCompsString = file.read()
         file.close ()
 
+    
+
     initialOrder = []
     teamNum = ''
     for char in order:
