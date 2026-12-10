@@ -55,7 +55,7 @@ def Main ():
 
     print ('check 5', file=sys.stderr)
 
-    print ('finalList: ' + finalList, file=sys.stderr)
+    print ('finalList: ' + str(finalList), file=sys.stderr)
 
     print (json.dumps(finalList))
     
