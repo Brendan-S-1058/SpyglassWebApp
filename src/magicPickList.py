@@ -25,6 +25,7 @@ def Main():
     order = getOrder(team)
 
     print('order: ' + str(order), file=sys.stderr)
+    print('path: ' + "public/data/Teams/" + team + "/" + team + "comps.txt", file=sys.stderr)
     #order = '2910,6324,1058,238,1678,3467,'
 
     with open ("public/data/Teams/" + team + "/" + team + "comps.txt", 'r') as file:
@@ -112,6 +113,7 @@ def Main():
 
 def getOrder(team):
 
+    print ('team: ' + str(team))
     with open ("public/data/Teams/" + team + "/" + team + "baselineOrder.txt", 'r') as file:
         rawOrder = file.read()
         file.close ()

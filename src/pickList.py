@@ -431,16 +431,13 @@ def Order (inputDict, teamDir, justWrite):
         if outputList[i][0] != '\n':
             toWrite += outputList[i][0] + ','
 
+    print ('teamDir: ' + str(teamDir), file=sys.stderr)
+    print ("path: " + "public/data/Teams/" + teamDir + "/" + teamDir + "baselineOrder.txt", file= sys.stderr)
+
     print ('toWrite: ' + str(toWrite), file=sys.stderr)
     with open ("public/data/Teams/" + teamDir + "/" + teamDir + "baselineOrder.txt", 'w') as file:
         file.write(str(toWrite))
         file.close ()
-
-    with open ("public/data/Teams/" + teamDir + "/" + teamDir + "baselineOrder.txt", 'r') as file:
-        rawOrder = file.read()
-        file.close ()
-
-    print ('readOrder: ' + str(rawOrder), file=sys.stderr)
 
     print ('check 2', file=sys.stderr)
     
