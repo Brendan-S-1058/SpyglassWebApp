@@ -101,11 +101,11 @@ def Main():
 
         links.append([Results[teamNum], teamNum])
 
-    finalOrder = sorted(links, key=lambda link: link[0])
+    finalOrder = sorted(links, key=lambda link: link[0], reverse=True)
 
     print ('finalOrder: ' + str(finalOrder), file=sys.stderr)
 
-    print (json.dumps(finalOrder))
+    print (json.dumps(str(finalOrder)))
 
     #print (Links)
 
