@@ -13,6 +13,11 @@ def Main ():
         justWrite = True
         inputI = inputI[2:]
 
+    print ('inputI[0]: ' + str(inputI[0]))
+
+    if (inputI[0] == ','):
+        inputI = inputI[1:]
+
     comma = False
     inputSo = ''
     team = ''
