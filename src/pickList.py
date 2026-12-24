@@ -13,7 +13,7 @@ def Main ():
         justWrite = True
         inputI = inputI[2:]
 
-    print ('inputI[0]: ' + str(inputI[0]))
+    print ('inputI[0]: ' + str(inputI[0]), file=sys.stderr)
 
     if (inputI[0] == ','):
         inputI = inputI[1:]
