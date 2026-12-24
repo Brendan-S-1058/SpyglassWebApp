@@ -11,11 +11,12 @@ def Main ():
     justWrite = False
     if inputI[0] + inputI[1] == 'jw':
         justWrite = True
+        inputI = inputI[2:]
 
     print ('inputI: ' + str(inputI), file=sys.stderr)
 
     if (inputI[0] == ','):
-        inputI = inputI[1:]
+        inputI = '1058,' + inputI[1:]
 
     comma = False
     inputSo = ''
